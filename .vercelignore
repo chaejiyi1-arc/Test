@@ -1,0 +1,10 @@
+.venv
+__pycache__
+.git
+.gitignore
+*.pyc
+*.pyo
+*.pyd
+*.xlsx
+*.csv
+node_modules
